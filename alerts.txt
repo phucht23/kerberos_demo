@@ -1,0 +1,5 @@
+[11:43 PM  17/10/2025] nhan: Nhập sai mật khẩu 1 lần (cảnh báo).
+[11:43 PM  17/10/2025] nhan: Nhập sai mật khẩu 2 lần (cảnh báo).
+[11:43 PM  17/10/2025] nhan: Tài khoản bị khóa 30 giây do sai mật khẩu 3 lần.
+[11:44 PM  17/10/2025] nhan: Tài khoản bị khóa 1 phút do sai mật khẩu 4 lần.
+[11:45 PM  17/10/2025] nhan: Tài khoản bị vô hiệu hóa vĩnh viễn do sai mật khẩu 5 lần.
